@@ -4,7 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI
 from app.models.base import Base
 from app.db.session import engine
-from app.routers.category import router as category_rourer
+from app.api.routers.category import router as category_rourer
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
